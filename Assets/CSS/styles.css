@@ -1,0 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+body {
+    background-image: url("../Img/bg.jpg");
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-image 0.6s ease-in-out;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(15px);
+    transition: backdrop-filter 0.4s ease;
+}
+
+body.weather-loaded::before {
+    backdrop-filter: blur(0px);
+}
+
+
+/* UTILITIES */
+
+/* END UTILITIES */
+
+.main-container {
+    width: 530px;
+    height: auto;
+    z-index: 1;
+    background: linear-gradient(to top, rgb(0, 0, 0, 0.15), rgb(255, 255, 255, 0.15));
+    border-radius: 12px;
+    backdrop-filter: blur(100px);
+    padding: 20px;
+}
+
+/* INPUT CONTAINER */
+.input-container {
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.city-input {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 99px;
+    border: 3px solid transparent;
+    background: rgba(0, 0, 0, 0.15);
+    outline: none;
+    font-weight: 500;
+    transition: 0.25s border;
+    padding-right: 45px;
+}
+
+.city-input:focus {
+    border: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.city-input::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.search-btn {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    display: flex;
+    cursor: pointer;
+    border: none;
+}
+
+/* END INPUT CONTAINER */
+
+/* WEATHER INFO */
+.weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px
+}
+
+.location-date-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.location{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.weather-summary-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.weather-summary-img{
+    width: 120px;
+    height: 120px;
+}
+
+.weather-summary-info{
+    text-align: end;
+}
+
+.weather-conditions-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.condition-item{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.condition-item span{
+    font-size: 30px;
+}
+
+.forcast-items-container{
+    display: flex;
+    gap: 15px;
+    overflow: scroll;
+    overflow-y: hidden;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 12px;
+}
+
+.forcast-items-container::-webkit-scrollbar{
+    height: 8px;
+}
+
+.forcast-items-container::-webkit-scrollbar-track{
+    background: rgb(0, 0, 0, 0.1);
+    border-radius: 99px;
+}
+
+.forcast-items-container::-webkit-scrollbar-thumb{
+    background: rgb(0, 0, 0, 0.15);
+    border-radius: 99px;
+}
+
+.forcast-item{
+    min-width: 85px;
+    background: rgb(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s background;
+}
+
+.forcast-item:hover{
+    background: rgb(255, 255, 255, 0.15);
+}
+.forcast-item-img{
+    width: 35px;
+    height: 35px;
+}
+/* END WEATHER INFO */
+
+/* MESSAGE SECTION */
+.section-message{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    margin-top: 10%;
+    margin-bottom: 5%;
+}
+
+.section-message img{
+    width: 54%;
+    height: auto;
+    margin-bottom: 15px;
+}
+/* END MESSAGE SECTION */
+
+/* Default */
+.aqi-value-txt {
+  font-weight: 600;
+}
+
+/* AQI Levels */
+.aqi-good {
+  color: #2ecc71;    /* Green */
+}
+
+.aqi-fair {
+  color: #f1c40f;    /* Yellow */
+}
+
+.aqi-moderate {
+  color: #b65e12;    /* Orange */
+}
+
+.aqi-poor {
+  color: #e74c3c;    /* Red */
+}
+
+.aqi-very-poor {
+  color: #8e44ad;    /* Purple */
+}

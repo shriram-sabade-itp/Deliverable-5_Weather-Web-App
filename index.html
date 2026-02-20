@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimaNow - Weather App</title>
+    <link rel="stylesheet" href="./Assets/CSS/styles.css">
+    <!-- Google Font Icons -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <!-- Standard Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./Assets/Img/download.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="./Assets/Img/download.ico">
+
+    <!-- Apple Touch Icon (iPhone/iPad) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+
+</head>
+
+<body>
+    <main class="main-container">
+        <!-- Input -->
+        <header class="input-container">
+            <input class="city-input" type="text" placeholder="Search location..." />
+            <button class="search-btn">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </button>
+        </header>
+
+        <!-- Weather Info -->
+        <section class="weather-info" style="display: none;">
+            <div class="location-date-container">
+                <div class="location">
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+                    <h4 class="country-txt">Country</h4>
+                </div>
+                <h4 class="current-date-txt regular-txt">Day, DD Month</h4>
+            </div>
+            <div class="weather-summary-container">
+                <img src="./Assets/Img/weather/clouds.svg" alt="clouds" class="weather-summary-img">
+                <div class="weather-summary-info">
+                    <h1 class="temp-text">29 °C</h1>
+                    <h3 class="condition-txt regular-txt">Cloudy</h3>
+                </div>
+            </div>
+
+            <div class="weather-conditions-container">
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">
+                        water_drop
+                    </span>
+                    <div class="condition-info">
+                        <h5 class="regular-txt">Humidity</h5>
+                        <h5 class="humidity-value-txt">55%</h5>
+                    </div>
+                </div>
+
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">
+                        air
+                    </span>
+                    <div class="condition-info">
+                        <h5 class="regular-txt">Wind Speed</h5>
+                        <h5 class="wind-value-txt">55 M/s</h5>
+                    </div>
+                </div>
+
+
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">speed</span>
+                    <div class="condition-info">
+                        <h5 class="regular-txt">Pressure</h5>
+                        <h5 class="pressure-value-txt">—</h5>
+                    </div>
+                </div>
+
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">
+                        masks
+                    </span>
+                    <div class="condition-info">
+                        <h5 class="regular-txt">AQI</h5>
+                        <h5 class="aqi-value-txt">—</h5>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="forcast-items-container">
+                <div class="forcast-item">
+                    <h5 class="forcast-item-date regular-txt">DD Month</h5>
+                    <img src="./Assets/Img/weather/thunderstorm.svg" alt="Thunder" class="forcast-item-img" />
+                    <h5 class="forcast-item-temp">29 °C</h5>
+                </div>
+
+                <div class="forcast-item">
+                    <h5 class="forcast-item-date regular-txt">DD Month</h5>
+                    <img src="./Assets/Img/weather/thunderstorm.svg" alt="Thunder" class="forcast-item-img" />
+                    <h5 class="forcast-item-temp">29 °C</h5>
+                </div>
+
+                <div class="forcast-item">
+                    <h5 class="forcast-item-date regular-txt">DD Month</h5>
+                    <img src="./Assets/Img/weather/thunderstorm.svg" alt="Thunder" class="forcast-item-img" />
+                    <h5 class="forcast-item-temp">29 °C</h5>
+                </div>
+
+                <div class="forcast-item">
+                    <h5 class="forcast-item-date regular-txt">DD Month</h5>
+                    <img src="./Assets/Img/weather/thunderstorm.svg" alt="Thunder" class="forcast-item-img" />
+                    <h5 class="forcast-item-temp">29 °C</h5>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-city section-message">
+            <img src="./Assets/Img/message/search-city.png" alt="search-city" />
+            <div>
+                <h1>Search City</h1>
+                <h4 class="regular-txt">
+                    Find out the weather conditions of the location
+                </h4>
+            </div>
+        </section>
+
+        <section class="not-found section-message" style="display: none;">
+            <img src="./Assets/Img/message/not-found.png" alt="search-city" />
+            <div>
+                <h1>Search City</h1>
+                <h4 class="regular-txt">
+                    Find out the weather conditions of the location
+                </h4>
+            </div>
+        </section>
+    </main>
+
+    <script src="./Assets/JS/script.js"></script>
+</body>
+
+</html>
